@@ -725,6 +725,30 @@ export default function App() {
         </div>
       </footer>
 
+      {/* Mobile App Bottom Navigation */}
+      <nav className="mobile-bottom-nav" aria-label="Mobile Navigation">
+        <a href="#top" className="mobile-nav-item active">
+          <Car size={20} />
+          <span>Home</span>
+        </a>
+        <a href="#inventory" className="mobile-nav-item">
+          <Search size={20} />
+          <span>Buy</span>
+        </a>
+        <button className="mobile-nav-item" onClick={() => setShowSellModal(true)}>
+          <Award size={20} />
+          <span>Sell</span>
+        </button>
+        <button className="mobile-nav-item" onClick={() => setShowAddModal(true)}>
+          <Plus size={20} />
+          <span>Add</span>
+        </button>
+        <a href="#social" className="mobile-nav-item">
+          <Star size={20} />
+          <span>Reviews</span>
+        </a>
+      </nav>
+
       {/* Vehicle Details Modal */}
       {selectedCar && (
         <div className="modal-backdrop" onClick={() => setSelectedCar(null)}>

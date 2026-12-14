@@ -569,12 +569,68 @@ button {
   gap: 16px;
 }
 
+.mobile-bottom-nav {
+  display: none;
+}
+
 @media (max-width: 860px) {
+  body {
+    padding-bottom: 76px;
+  }
   .filter-bar {
     grid-template-columns: 1fr;
   }
   .nav-links,
-  .topbar {
+  .topbar,
+  .nav-actions {
     display: none;
+  }
+  .hero {
+    min-height: auto;
+    padding: 44px 0 36px;
+  }
+  .car-grid {
+    grid-template-columns: 1fr;
+  }
+  .modal-backdrop {
+    padding: 0;
+    align-items: end;
+  }
+  .modal {
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    max-height: 92vh;
+  }
+  .mobile-bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 50;
+    height: 68px;
+    background: rgba(10, 13, 20, 0.96);
+    backdrop-filter: blur(16px);
+    border-top: 1px solid var(--border);
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    align-items: center;
+    padding: 0 6px;
+  }
+  .mobile-nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: var(--muted);
+    background: none;
+    border: none;
+    padding: 6px 0;
+  }
+  .mobile-nav-item.active,
+  .mobile-nav-item:hover {
+    color: var(--accent);
   }
 }
