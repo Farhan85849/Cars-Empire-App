@@ -325,9 +325,17 @@ export default function App() {
       <header className="navbar">
         <div className="container navbar-inner">
           <a href="#top" className="brand">
-            <span className="brand-badge">
-              <Car size={20} />
-            </span>
+            <img
+              src="/logo.jpg"
+              alt="Cars Empire"
+              style={{
+                width: 44,
+                height: 44,
+                borderRadius: '50%',
+                objectFit: 'cover',
+                border: '1.5px solid #00e5ff',
+              }}
+            />
             <span>Cars Empire</span>
           </a>
 

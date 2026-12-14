@@ -1,0 +1,17 @@
+{
+  "name": "Cars Empire",
+  "short_name": "Cars Empire",
+  "description": "Cars Empire — Luxury & Certified Pre-Owned Vehicles",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07090d",
+  "theme_color": "#07090d",
+  "icons": [
+    {
+      "src": "/logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
