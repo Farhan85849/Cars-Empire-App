@@ -1,0 +1,10 @@
+{
+  "name": "cars-empire",
+  "version": "1.0.0",
+  "description": "Cars Empire full-stack dealership application",
+  "scripts": {
+    "start": "node backend/server.js",
+    "seed": "node backend/seed.js",
+    "build": "cd frontend && npm run build"
+  }
+}
